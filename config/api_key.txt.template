@@ -1,0 +1,15 @@
+# Multi-Agent Image - API Key 配置
+# ================================================================
+# GPT-Image-2 通过 apimart.ai 提供服务
+# 访问 https://apimart.ai 注册并获取 API Key
+#
+# 使用方式：
+# 1. 复制此文件为 api_key.txt（在同一目录下）
+# 2. 将下方的 YOUR_API_KEY_HERE 替换为你的实际 API Key
+# 3. 只保留一行内容，不要有多余空格或换行
+#
+# 优先级：config/api_key.txt > 环境变量 OPENAI_API_KEY
+# 填写完后请删除所有带井号的内容，本文件最终应该只剩下一个可用的API_KEY_HERE，无其他内容
+# ================================================================
+
+YOUR_API_KEY_HERE
