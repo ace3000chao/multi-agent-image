@@ -7,6 +7,15 @@
 原始项目面向 Hermes 运行环境，本版本针对 OpenClaw 进行了路径重构、API Key 配置内化、文档优化等工作。
 
 ---
+## 应用案例
+
+问：请你帮我使用multi-agent-image这个skills设计一张就是宣传“multi-agent-image”这个skills的海报
+
+答：（基于openclaw的设计师Agent）
+
+![输入图片说明](demo.png)
+
+---
 
 ## 本版本主要修改与适配
 
